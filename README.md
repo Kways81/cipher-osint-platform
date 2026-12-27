@@ -9,7 +9,17 @@ anomaly alerts from an R analytics layer.
 > data is invented. Cipher is a portfolio/learning project —
 > it is not for profiling real private individuals.
 
-<!-- TODO screenshots: dashboard, case graph, analytics (browser download failed on build VM, 2026-12-27) -->
+## Screenshots
+
+Seeded with fictional demo data (`backend/seed_demo.py`).
+
+![Dashboard](docs/screenshots/dashboard.png)
+
+![Case detail with entities and encrypted notes](docs/screenshots/case-detail.png)
+
+![Entity relationship graph](docs/screenshots/entity-graph.png)
+
+![Analytics — entity risk scores](docs/screenshots/analytics.png)
 
 ## Architecture
 
