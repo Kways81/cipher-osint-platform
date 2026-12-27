@@ -1,0 +1,9 @@
+title = "Cipher portfolio"
+[extend]
+useDefault = true
+[allowlist]
+description = "Fictional test-fixture passwords only"
+paths = [
+  '''backend/tests/.*''',
+  '''mobile/test/.*''',
+]

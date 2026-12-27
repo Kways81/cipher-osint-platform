@@ -1,0 +1,5 @@
+target-version = "py312"
+[lint]
+ignore = ["B008"]  # FastAPI Depends() in parameter defaults is the framework idiom
+[lint.per-file-ignores]
+"app/models/__init__.py" = ["F401"]  # re-exports register models on Base.metadata
